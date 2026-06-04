@@ -1,0 +1,6 @@
+{
+  "name": "BIM 4D Viewer",
+  "description": "A 4D BIM viewer that links IFC models with CSV schedules for construction sequencing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
